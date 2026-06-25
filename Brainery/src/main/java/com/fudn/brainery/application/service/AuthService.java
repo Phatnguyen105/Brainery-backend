@@ -47,6 +47,7 @@ public class AuthService {
     private final JwtService jwtService;
     private final UserMapper userMapper;
     private final MessageService messageService;
+    private final AuditLogService auditLogService;
 
     public AuthService(
             UserRepository userRepository,
@@ -57,7 +58,8 @@ public class AuthService {
             PasswordEncoder passwordEncoder,
             JwtService jwtService,
             UserMapper userMapper,
-            MessageService messageService
+            MessageService messageService,
+            AuditLogService auditLogService
     ) {
         this.userRepository = userRepository;
         this.roleRepository = roleRepository;
@@ -68,6 +70,7 @@ public class AuthService {
         this.jwtService = jwtService;
         this.userMapper = userMapper;
         this.messageService = messageService;
+        this.auditLogService = auditLogService;
     }
 
     @Transactional
@@ -137,6 +140,7 @@ public class AuthService {
         refreshTokenEntity.setTokenHash(refreshTokenHash);
         refreshTokenEntity.setExpiresAt(Instant.now().plusMillis(jwtService.getRefreshTokenExpirationMs()));
         refreshTokenRepository.save(refreshTokenEntity);
+        auditLogService.record(user.getEmail(), parseUuid(user.getId()), "LOGIN", "User", user.getId(), "User logged in");
 
         return new TokenResponse(accessToken, refreshToken, "Bearer", jwtService.getAccessTokenExpirationMs());
     }
@@ -174,6 +178,7 @@ public class AuthService {
                 .orElseThrow(() -> new NotFoundException(messageService, "not_found.refresh_token"));
         token.setRevokedAt(Instant.now());
         refreshTokenRepository.save(token);
+        auditLogService.record(token.getUser().getEmail(), parseUuid(token.getUser().getId()), "LOGOUT", "User", token.getUser().getId(), "User logged out");
     }
 
     @Transactional(readOnly = true)
@@ -202,6 +207,14 @@ public class AuthService {
         device.setUserAgent(request.getUserAgent());
         device.setLastSeenAt(Instant.now());
         userDeviceRepository.save(device);
+    }
+
+    private UUID parseUuid(String value) {
+        try {
+            return UUID.fromString(value);
+        } catch (Exception ex) {
+            return null;
+        }
     }
 
     private String generateRefreshToken() {

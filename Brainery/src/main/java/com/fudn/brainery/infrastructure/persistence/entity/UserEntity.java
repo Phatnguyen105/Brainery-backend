@@ -19,7 +19,7 @@ import java.util.Set;
 public class UserEntity extends BaseEntity {
 
     @Id
-    @Column(length = 36)
+    @Column(nullable = false, length = 36)
     private String id;
 
     @Column(name = "full_name", nullable = false)
@@ -49,7 +49,11 @@ public class UserEntity extends BaseEntity {
 
     @PrePersist
     void onCreate() {
-        this.updatedAt = Instant.now();
+        Instant now = Instant.now();
+        if (getCreatedAt() == null) {
+            setCreatedAt(now);
+        }
+        this.updatedAt = now;
     }
 
     @PreUpdate

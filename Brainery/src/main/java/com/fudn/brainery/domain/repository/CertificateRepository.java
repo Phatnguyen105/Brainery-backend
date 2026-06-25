@@ -1,0 +1,3 @@
+package com.fudn.brainery.domain.repository;
+import com.fudn.brainery.presentation.response.*; import java.util.*;
+public interface CertificateRepository { default List<CertificateResponse> findMyCertificates(String userEmail){return List.of();} default CertificateResponse verifyCertificate(String verificationCode){return CertificateResponse.verify(verificationCode);} default CertificateResponse issueCertificate(UUID enrollmentId){return CertificateResponse.issue(enrollmentId);} }

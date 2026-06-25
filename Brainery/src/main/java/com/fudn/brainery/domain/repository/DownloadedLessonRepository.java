@@ -1,0 +1,3 @@
+package com.fudn.brainery.domain.repository;
+import com.fudn.brainery.presentation.request.*; import com.fudn.brainery.presentation.response.*; import java.util.*;
+public interface DownloadedLessonRepository { default List<DownloadedLessonResponse> findDownloadedLessons(String userEmail, String deviceId){return List.of();} default DownloadedLessonResponse createDownloadedLesson(String userEmail, DownloadedLessonRequest request){return DownloadedLessonResponse.fromRequest(UUID.randomUUID(), request);} default DownloadedLessonResponse removeDownloadedLesson(String userEmail, UUID downloadId){return DownloadedLessonResponse.removed(downloadId);} }

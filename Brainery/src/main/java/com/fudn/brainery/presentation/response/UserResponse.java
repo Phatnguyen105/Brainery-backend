@@ -5,7 +5,7 @@ import java.util.List;
 
 public class UserResponse {
 
-    private final String userId;
+    private final String id;
     private final String fullName;
     private final String email;
     private final String phoneNumber;
@@ -14,7 +14,7 @@ public class UserResponse {
     private final Instant createdAt;
 
     public UserResponse(
-            String userId,
+            String id,
             String fullName,
             String email,
             String phoneNumber,
@@ -22,7 +22,7 @@ public class UserResponse {
             List<String> roles,
             Instant createdAt
     ) {
-        this.userId = userId;
+        this.id = id;
         this.fullName = fullName;
         this.email = email;
         this.phoneNumber = phoneNumber;
@@ -31,8 +31,8 @@ public class UserResponse {
         this.createdAt = createdAt;
     }
 
-    public String getUserId() {
-        return userId;
+    public String getId() {
+        return id;
     }
 
     public String getFullName() {

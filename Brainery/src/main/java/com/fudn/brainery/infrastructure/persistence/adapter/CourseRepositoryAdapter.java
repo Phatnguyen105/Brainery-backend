@@ -2,8 +2,11 @@ package com.fudn.brainery.infrastructure.persistence.adapter;
 
 import com.fudn.brainery.domain.model.CourseEnrollmentInfo;
 import com.fudn.brainery.domain.repository.CourseRepository;
+import java.util.List;
+import java.util.Map;
 import java.util.Optional;
 import java.util.UUID;
+import org.springframework.jdbc.core.namedparam.NamedParameterJdbcTemplate;
 import org.springframework.stereotype.Repository;
 
 /**
@@ -13,11 +16,30 @@ import org.springframework.stereotype.Repository;
 @Repository
 public class CourseRepositoryAdapter implements CourseRepository {
 
-    /**
-     * Outlines the course lookup required before direct enrollment.
-     */
+    private final NamedParameterJdbcTemplate jdbcTemplate;
+
+    public CourseRepositoryAdapter(NamedParameterJdbcTemplate jdbcTemplate) {
+        this.jdbcTemplate = jdbcTemplate;
+    }
+
     @Override
     public Optional<CourseEnrollmentInfo> findEnrollmentInfoById(UUID courseId) {
-        throw new UnsupportedOperationException("Course enrollment lookup is not implemented yet");
+        String sql = """
+                SELECT course_id, status, price
+                FROM courses
+                WHERE course_id = :courseId AND deleted_at IS NULL
+                """;
+        List<CourseEnrollmentInfo> results = jdbcTemplate.query(
+                sql,
+                Map.of("courseId", courseId.toString()),
+                (rs, rowNum) -> {
+                    CourseEnrollmentInfo info = new CourseEnrollmentInfo();
+                    info.setId(UUID.fromString(rs.getString("course_id")));
+                    info.setPublished("Published".equalsIgnoreCase(rs.getString("status")));
+                    info.setPrice(rs.getBigDecimal("price"));
+                    return info;
+                }
+        );
+        return results.stream().findFirst();
     }
 }

@@ -16,6 +16,7 @@ import com.fudn.brainery.application.service.MessageService;
 import com.fudn.brainery.domain.exception.NotFoundException;
 import com.fudn.brainery.presentation.advice.GlobalExceptionHandler;
 import com.fudn.brainery.presentation.request.LearningProgressRequest;
+import com.fudn.brainery.presentation.response.CourseProgressResponse;
 import com.fudn.brainery.presentation.response.LearningProgressResponse;
 import java.math.BigDecimal;
 import java.security.Principal;

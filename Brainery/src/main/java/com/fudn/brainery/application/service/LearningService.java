@@ -13,6 +13,6 @@ public class LearningService {
     public Page<CourseSummaryResponse> findMyEnrollments(String userEmail, Pageable pageable) { return repository.findMyEnrollments(userEmail, pageable); }
     public EnrollmentStatusResponse findMyEnrollment(String userEmail, UUID courseId) { return repository.findMyEnrollment(userEmail, courseId); }
     @Transactional public LearningProgressResponse updateLessonProgress(String userEmail, UUID lessonId, LearningProgressRequest request) { return repository.updateLessonProgress(userEmail, lessonId, request); }
-    public LearningProgressResponse findCourseProgress(String userEmail, UUID courseId) { return repository.findCourseProgress(userEmail, courseId); }
+    public CourseProgressResponse findCourseProgress(String userEmail, UUID courseId) { return repository.findCourseProgress(userEmail, courseId); }
     @Transactional public LearningProgressResponse completeLesson(String userEmail, UUID lessonId) { return repository.completeLesson(userEmail, lessonId); }
 }

@@ -6,6 +6,7 @@ import com.fudn.brainery.presentation.response.ApiResponse;
 import com.fudn.brainery.presentation.response.CourseSummaryResponse;
 import com.fudn.brainery.presentation.response.EnrollmentStatusResponse;
 import com.fudn.brainery.presentation.response.LearningProgressResponse;
+import com.fudn.brainery.presentation.response.CourseProgressResponse;
 import com.fudn.brainery.presentation.response.PageResponse;
 import jakarta.validation.Valid;
 import java.security.Principal;
@@ -50,7 +51,7 @@ public class LearningController extends BaseController {
     }
 
     @GetMapping("/courses/{courseId}/progress")
-    public ResponseEntity<ApiResponse<LearningProgressResponse>> courseProgress(Principal principal, @PathVariable UUID courseId) {
+    public ResponseEntity<ApiResponse<CourseProgressResponse>> courseProgress(Principal principal, @PathVariable UUID courseId) {
         return ok(learningService.findCourseProgress(principal.getName(), courseId));
     }
 

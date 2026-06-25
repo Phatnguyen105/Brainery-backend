@@ -9,6 +9,7 @@ import com.fudn.brainery.domain.exception.NotFoundException;
 import com.fudn.brainery.domain.repository.LearningRepository;
 import com.fudn.brainery.presentation.request.LearningProgressRequest;
 import com.fudn.brainery.presentation.response.LearningProgressResponse;
+import com.fudn.brainery.presentation.response.CourseProgressResponse;
 import java.math.BigDecimal;
 import java.util.UUID;
 import org.junit.jupiter.api.Test;

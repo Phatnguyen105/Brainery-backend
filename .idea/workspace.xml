@@ -5,23 +5,19 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="edbd54a1-98ce-4634-80da-d9227219e5f0" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/mapper/UserMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/mapper/UserMapper.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/AuthService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/EnrollmentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/EnrollmentService.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/UserRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseRepositoryAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/EnrollmentRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/EnrollmentRepositoryAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserDeviceRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserDeviceRepositoryAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserRepositoryAdapter.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserRoleEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserRoleEntity.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/jpa/UserDeviceJpaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/jpa/UserDeviceJpaRepository.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/security/SecurityConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/advice/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/advice/GlobalExceptionHandler.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/UserResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/UserResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/LearningService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/LearningService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/LearningRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/LearningRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseCatalogRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseCatalogRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/LearningRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/LearningRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/QuizRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/QuizRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/ReviewRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/ReviewRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/controller/LearningController.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/controller/LearningController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/EnrollmentStatusResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/EnrollmentStatusResponse.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/Brainery/src/main/resources/messages.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/resources/messages.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/application/service/LearningServiceTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/application/service/LearningServiceTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/integration/DbInspectTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/integration/DbInspectTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/presentation/controller/LearningControllerApiTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/test/java/com/fudn/brainery/presentation/controller/LearningControllerApiTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -198,7 +194,7 @@
       <workItem from="1782311199152" duration="1421000" />
       <workItem from="1782384271298" duration="1109000" />
       <workItem from="1782385882346" duration="4313000" />
-      <workItem from="1782395109963" duration="2985000" />
+      <workItem from="1782395109963" duration="7100000" />
     </task>
     <servers />
   </component>

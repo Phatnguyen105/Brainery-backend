@@ -235,6 +235,8 @@ public class CourseCatalogRepositoryAdapter implements CourseCatalogRepository {
             case "price_desc" -> "ORDER BY c.price DESC, c.created_at DESC";
             case "rating" -> "ORDER BY c.average_rating DESC, c.total_reviews DESC";
             case "newest" -> "ORDER BY c.created_at DESC";
+            case "popular" -> "ORDER BY c.total_reviews DESC, c.average_rating DESC";
+            case "best_seller" -> "ORDER BY (SELECT COUNT(*) FROM enrollments e WHERE e.course_id = c.course_id) DESC, c.created_at DESC";
             default -> "ORDER BY c.is_featured DESC, c.average_rating DESC, c.created_at DESC";
         };
     }

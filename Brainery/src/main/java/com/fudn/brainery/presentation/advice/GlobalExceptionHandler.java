@@ -8,6 +8,8 @@ import java.util.List;
 import java.util.stream.Collectors;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
+import org.springframework.security.access.AccessDeniedException;
+import org.springframework.security.authorization.AuthorizationDeniedException;
 import org.springframework.validation.FieldError;
 import org.springframework.web.bind.MethodArgumentNotValidException;
 import org.springframework.web.bind.annotation.ExceptionHandler;
@@ -46,6 +48,12 @@ public class GlobalExceptionHandler {
         HttpStatus status = mapStatus(ex.getCode());
         ApiResponse<Void> response = ApiResponse.of(ex.getCode(), ex.getMessage(), null);
         return ResponseEntity.status(status).body(response);
+    }
+
+    @ExceptionHandler({AuthorizationDeniedException.class, AccessDeniedException.class})
+    public ResponseEntity<ApiResponse<Void>> handleAccessDenied(Exception ex) {
+        return ResponseEntity.status(HttpStatus.FORBIDDEN)
+                .body(ApiResponse.of("FORBIDDEN", messageService.getMessage("forbidden.access_denied"), null));
     }
 
     /**

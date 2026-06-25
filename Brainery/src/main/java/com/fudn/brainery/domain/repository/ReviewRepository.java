@@ -1,0 +1,3 @@
+package com.fudn.brainery.domain.repository;
+import com.fudn.brainery.presentation.request.*; import com.fudn.brainery.presentation.response.*; import java.util.*; import org.springframework.data.domain.*;
+public interface ReviewRepository { default Page<ReviewResponse> findCourseReviews(UUID courseId, Pageable pageable){return Page.empty(pageable);} default ReviewResponse createReview(String userEmail, UUID courseId, ReviewRequest request){return ReviewResponse.fromRequest(UUID.randomUUID(), courseId, userEmail, request);} default ReviewResponse updateReview(String userEmail, UUID reviewId, ReviewRequest request){return ReviewResponse.fromRequest(reviewId, null, userEmail, request);} default void deleteReview(String userEmail, UUID reviewId){} }

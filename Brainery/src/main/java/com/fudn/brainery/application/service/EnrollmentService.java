@@ -78,6 +78,9 @@ public class EnrollmentService {
      * Converts the existing authentication user identifier into the platform UUID type.
      */
     private UUID parseUserId(String userId) {
+        if (userId == null || userId.isBlank()) {
+            throw new BadRequestException(messageService, "bad_request.user_id_invalid");
+        }
         try {
             return UUID.fromString(userId);
         } catch (IllegalArgumentException ex) {

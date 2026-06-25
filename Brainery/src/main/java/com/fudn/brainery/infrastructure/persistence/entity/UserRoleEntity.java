@@ -6,7 +6,9 @@ import jakarta.persistence.FetchType;
 import jakarta.persistence.Id;
 import jakarta.persistence.JoinColumn;
 import jakarta.persistence.ManyToOne;
+import jakarta.persistence.PrePersist;
 import jakarta.persistence.Table;
+import java.time.Instant;
 
 @Entity
 @Table(name = "user_roles")
@@ -16,6 +18,9 @@ public class UserRoleEntity extends BaseEntity {
     @Column(length = 36)
     private String id;
 
+    @Column(name = "user_role_id", nullable = false, length = 36)
+    private String userRoleId;
+
     @ManyToOne(fetch = FetchType.LAZY)
     @JoinColumn(name = "user_id", nullable = false)
     private UserEntity user;
@@ -24,12 +29,30 @@ public class UserRoleEntity extends BaseEntity {
     @JoinColumn(name = "role_id", nullable = false)
     private RoleEntity role;
 
+    @PrePersist
+    void onCreate() {
+        if (userRoleId == null) {
+            userRoleId = id;
+        }
+        if (getCreatedAt() == null) {
+            setCreatedAt(Instant.now());
+        }
+    }
+
     public String getId() {
         return id;
     }
 
     public void setId(String id) {
         this.id = id;
+    }
+
+    public String getUserRoleId() {
+        return userRoleId;
+    }
+
+    public void setUserRoleId(String userRoleId) {
+        this.userRoleId = userRoleId;
     }
 
     public UserEntity getUser() {

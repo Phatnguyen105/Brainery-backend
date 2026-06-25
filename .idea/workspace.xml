@@ -1,7 +1,165 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="PropertiesComponent">{}</component>
-  <component name="RunManager">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="edbd54a1-98ce-4634-80da-d9227219e5f0" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/mapper/UserMapper.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/mapper/UserMapper.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/AuthService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/AuthService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/EnrollmentService.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/application/service/EnrollmentService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/UserRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/domain/repository/UserRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/CourseRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/EnrollmentRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/EnrollmentRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserDeviceRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserDeviceRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserRepositoryAdapter.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/adapter/UserRepositoryAdapter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserRoleEntity.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/entity/UserRoleEntity.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/jpa/UserDeviceJpaRepository.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/persistence/jpa/UserDeviceJpaRepository.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/security/SecurityConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/infrastructure/security/SecurityConfig.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/advice/GlobalExceptionHandler.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/advice/GlobalExceptionHandler.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/UserResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/java/com/fudn/brainery/presentation/response/UserResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Brainery/src/main/resources/messages.properties" beforeDir="false" afterPath="$PROJECT_DIR$/Brainery/src/main/resources/messages.properties" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3EaX0a9NuS2w1mbj7zSOU2mxXts" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.AdminCourseControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AssessmentDiscussionControllersApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.AuditLogControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CommerceControllersApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ContentManagementControllersApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CourseControllerApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CourseControllerTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.EnrollmentControllerApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LearningControllerApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.LessonControllerApiTest.executor&quot;: &quot;Run&quot;,
+    &quot;Maven.Brainery [test].executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;Spring Boot.BraineryApplication.executor&quot;: &quot;Run&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;dev&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="RunManager" selected="Spring Boot.BraineryApplication">
+    <configuration name="CourseControllerApiTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Brainery" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fudn.brainery.presentation.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fudn.brainery.presentation.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.fudn.brainery.presentation.controller.CourseControllerApiTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="CourseControllerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Brainery" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fudn.brainery.presentation.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fudn.brainery.presentation.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.fudn.brainery.presentation.controller.CourseControllerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="EnrollmentControllerApiTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Brainery" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fudn.brainery.presentation.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fudn.brainery.presentation.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.fudn.brainery.presentation.controller.EnrollmentControllerApiTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LearningControllerApiTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Brainery" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fudn.brainery.presentation.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fudn.brainery.presentation.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.fudn.brainery.presentation.controller.LearningControllerApiTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="LessonControllerApiTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Brainery" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.fudn.brainery.presentation.controller.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.fudn.brainery.presentation.controller" />
+      <option name="MAIN_CLASS_NAME" value="com.fudn.brainery.presentation.controller.LessonControllerApiTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="BraineryApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="Brainery" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.fudn.brainery.BraineryApplication" />
@@ -9,5 +167,42 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.LessonControllerApiTest" />
+        <item itemvalue="JUnit.LearningControllerApiTest" />
+        <item itemvalue="JUnit.EnrollmentControllerApiTest" />
+        <item itemvalue="JUnit.CourseControllerTest" />
+        <item itemvalue="JUnit.CourseControllerApiTest" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="edbd54a1-98ce-4634-80da-d9227219e5f0" name="Changes" comment="" />
+      <created>1780417432260</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1780417432260</updated>
+      <workItem from="1780417434567" duration="1720000" />
+      <workItem from="1780449280649" duration="6497000" />
+      <workItem from="1780467521517" duration="4376000" />
+      <workItem from="1780477203945" duration="1097000" />
+      <workItem from="1780497426848" duration="3762000" />
+      <workItem from="1780535640636" duration="5369000" />
+      <workItem from="1780626896822" duration="37000" />
+      <workItem from="1781020291371" duration="606000" />
+      <workItem from="1781021041738" duration="2182000" />
+      <workItem from="1781046280940" duration="3026000" />
+      <workItem from="1781055454776" duration="601000" />
+      <workItem from="1782311199152" duration="1421000" />
+      <workItem from="1782384271298" duration="1109000" />
+      <workItem from="1782385882346" duration="4313000" />
+      <workItem from="1782395109963" duration="2985000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
 </project>
